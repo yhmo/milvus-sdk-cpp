@@ -21,11 +21,7 @@ include(FetchContent)
 # milvus server v2.4.23 is using grpc v1.59.0
 # There is a upb lib linking error is occurring on macOS ARM64 with gRPC 1.65.0.
 # Use grpc 1.59.0 for macOS, 1.65.0 for other platforms
-if (APPLE)
-    set(GRPC_VERSION 1.59.0)
-else()
-    set(GRPC_VERSION 1.65.0)
-endif()
+set(GRPC_VERSION 1.65.0)
 set(GOOGLETEST_VERSION 1.12.1)
 Set(FETCHCONTENT_QUIET FALSE)
 
